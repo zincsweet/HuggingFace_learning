@@ -1,0 +1,48 @@
+# Editors, notebooks and Python environments
+.vscode/
+.idea/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+.conda/
+.DS_Store
+Thumbs.db
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+.huggingface/
+.hf_token
+*.pem
+*.key
+
+# Hugging Face cache, generated datasets and tokenizers
+.cache/
+hf_cache/
+*.arrow
+processed_data/
+roberta_model_tokenizer/
+hflrbt3_tokenizer/
+hflrbt3_model/
+
+# Model weights, training checkpoints and logs
+*.safetensors
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.gguf
+pytorch_model*.bin
+training_args.bin
+checkpoint/
+checkpoints/
+checkpoint-*/
+runs/
+wandb/
+*.log
+events.out.tfevents.*
